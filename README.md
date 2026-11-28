@@ -82,7 +82,7 @@ mission: "Turning data and ideas into intelligent solutions."
 <h3 align="center">💻 Programming Languages</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,python,cpp,mysql&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=java,python,mysql&theme=dark" />
 </p>
 
 <h3 align="center">🧠 Data Science & Machine Learning</h3>
