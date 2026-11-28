@@ -29,7 +29,9 @@ jobs:
         run: npm ci --prefix /tmp/leetcode-generator
 
       - name: Generate LeetCode calendar
-        run: node /tmp/leetcode-generator/generate.js IVER3
+        run: |
+          cd /tmp/leetcode-generator
+          node generate.js IVER3
 
       - name: Copy heatmap only
         run: |
