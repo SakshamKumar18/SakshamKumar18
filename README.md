@@ -101,11 +101,15 @@ I enjoy exploring the intersection of programming, analytics, and machine learni
 
 <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=SakshamKumar18&theme=dark&hide_border=true&background=0d1117&ring=10b981&fire=22d3ee&currStreakLabel=34d399" alt="GitHub Streak" />
 
+
+---
+
 ## `05` / LEETCODE ACTIVITY
 
 <div align="center">
+  <img src="./assets/leetcode-heatmap.svg" width="100%" alt="LeetCode Submission Heatmap"/>
+</div>
 
-<img src="https://leetcode-calander-svg.vercel.app/IVER3" width="100%" alt="LeetCode Submission Heatmap"/>
 
 </div>
 
