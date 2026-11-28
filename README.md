@@ -53,7 +53,7 @@ I enjoy exploring the intersection of programming, analytics, and machine learni
 ### Programming Languages
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=java,python,cpp,mysql&theme=dark" />
+<img src="https://skillicons.dev/icons?i=java,python,mysql&theme=dark" />
 </p>
 
 ### Data Science & Machine Learning
