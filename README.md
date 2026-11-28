@@ -93,7 +93,7 @@ I enjoy exploring the intersection of programming, analytics, and machine learni
 
 <div align="center">
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=SakshamKumar18&bg_color=0d1117&color=34d399&line=10b981&point=22d3ee&area=true&hide_border=true&custom_title=MY%20CONTRIBUTION%20ACTIVITY" />
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=SakshamKumar18&bg_color=0d1117&color=34d399&line=10b981&point=22d3ee&area=true&hide_border=true />
 
 <br/><br/>
 
