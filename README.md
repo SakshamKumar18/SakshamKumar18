@@ -98,7 +98,7 @@ mission: "Turning data and ideas into intelligent solutions."
 <h3 align="center">🛠️ Tools & Technologies</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,docker,vscode,pycharm&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,pycharm&theme=dark" />
 </p>
 
 <h3 align="center">📊 Analytics & Visualization</h3>
