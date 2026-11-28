@@ -89,17 +89,26 @@ I enjoy exploring the intersection of programming, analytics, and machine learni
 
 ---
 
+
+
+---
+
+
+
+
+
+---
+
+
+---
+
 ## `04` / GITHUB ACTIVITY
 
 <div align="center">
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=SakshamKumar18&bg_color=0d1117&color=34d399&line=10b981&point=22d3ee&area=true&hide_border=true />
+<img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=SakshamKumar18&bg_color=0d1117&color=34d399&line=10b981&point=22d3ee&area=true&hide_border=true&custom_title=MY%20CONTRIBUTION%20ACTIVITY" alt="GitHub Contribution Activity"/>
 
-<br/><br/>
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=SakshamKumar18&show_icons=true&theme=transparent&hide_border=true&title_color=34d399&icon_color=10b981&text_color=c9d1d9" alt="GitHub Statistics" />
-
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=SakshamKumar18&theme=dark&hide_border=true&background=0d1117&ring=10b981&fire=22d3ee&currStreakLabel=34d399" alt="GitHub Streak" />
+</div>
 
 
 ---
